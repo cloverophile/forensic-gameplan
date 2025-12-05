@@ -48,7 +48,7 @@ if (Test-Path $MEMORY_FILE_PATH) {
 
 if (Test-Path $MFT_FILE_PATH) {
     Copy-Item -Path $MFT_FILE_PATH -Destination "C:\$workingDir\$MFT" -Force
-    & $MFTECmd -f "C:\$workingDir\$MFT" --csv "C:\$workingDir\" --csvf "mft.csv" *> $null
+    & $MFTECmd -f $MFT_FILE_PATH --csv "C:\$workingDir\" --csvf "mft.csv" *> $null
     Write-Host "`n MFT File processed successfully." -ForegroundColor Green
 }
 
